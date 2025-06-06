@@ -10,7 +10,7 @@ function App() {
           Edit <code>src/App.js</code> and save to reload.
         </p>
         <p>
-          The photo gallery
+          The photo gallery.
         </p>
         <a
           className="App-link"
