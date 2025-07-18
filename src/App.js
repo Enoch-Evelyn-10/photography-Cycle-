@@ -3,8 +3,9 @@ import './App.css';
 import React, { useState, useEffect} from 'react';
 
 const imageList = [
-  "https://myphotos-nocturne.s3.us-east-1.amazonaws.com/astral-fish.jpg",
-  "https://myphotos-nocturne.s3.us-east-1.amazonaws.com/astral-butterflies.jpg"
+  "https://myphotos-nocturne.s3.us-east-1.amazonaws.com/Cherri+jpeg+test.jpg",
+  "https://myphotos-nocturne.s3.us-east-1.amazonaws.com/Anisha+png+test.png",
+  "https://myphotos-nocturne.s3.us-east-1.amazonaws.com/night-time-vibes.png"
 ]
 
 function App() {
