@@ -38,15 +38,15 @@ function App() {
   useEffect(() => {
     const interval = setInterval(() => {
       setIndex(prev => (prev + 1) % imageList.length);
-  //This part of the syntax is time being meseasured in 3000 ms which equals 30s 
-    }, 3000); // change every 3 seconds
+  //This part of the syntax is time being meseasured in 3000 ms which equals 3s 
+    }, 5000); // change every 3 seconds
 
     return () => clearInterval(interval);
   }, []);
 
   return (
     <div className="App">
-      <h1>Elite Exhibition</h1>
+      <h1>Elite Exhibit</h1>
       <img
         src={imageList[index]}
         alt={`Slide ${index}`}
